@@ -1,24 +1,24 @@
 class Dryrun < Formula
   desc "PostgreSQL schema intelligence MCP server with offline linting, migration safety analysis, and query validation"
   homepage "https://github.com/boringSQL/dryrun"
-  version "0.22.0"
+  version "0.23.0"
   license "BSD-2-Clause"
 
   on_macos do
     on_arm do
       url "https://github.com/boringSQL/dryrun/releases/download/v#{version}/dry_run_cli-aarch64-apple-darwin.tar.xz"
-      sha256 "400633595967151d1bb7ca9f30c9f9f50a162be8a8eb1bbb0105c36d2634497a"
+      sha256 "2e09bbfa67f78555175d68e75b09e07468634d34331b01bb551f64d48e5e5631"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/boringSQL/dryrun/releases/download/v#{version}/dry_run_cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "18a41471d1172e3c6b0fbf69d26a081d44c779a307e753b2c7198c768d05792c"
+      sha256 "54d914289f1f7458a4220ca4e013a725adcc6a19e837c56a4ae2a335ed5921a1"
     end
     on_intel do
       url "https://github.com/boringSQL/dryrun/releases/download/v#{version}/dry_run_cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "51e473297bd1a0e86b8f4bb0c2532e5b124aa1afc937b5f9e28be4ead28a7b92"
+      sha256 "1d07ebe8907d639bcb735553b3b752ed95feb046e7ce97489faed65eb459dff6"
     end
   end
 
